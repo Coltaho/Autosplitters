@@ -14,6 +14,7 @@ state("fceux", "v2.2.3")
 	byte stage : 0x436B04, 0x22;
 	// byte xpos : 0x436B04, 0x22;
 	byte screen : 0x436B04, 0xCB; //1 on intro screen
+	byte room : 0x3DA4EC, 0x29;
 }
 
 state("fceux", "v2.6.4")
@@ -28,6 +29,7 @@ state("fceux", "v2.6.4")
 	byte stage : 0x3DA4EC, 0x22;
 	// byte xpos : 0x3DA4EC, 0x22;
 	byte screen : 0x3DA4EC, 0xCB; //1 on intro screen
+	byte room : 0x3DA4EC, 0x29;
 }
 
 state("nestopia")
@@ -44,6 +46,7 @@ state("nestopia")
 	byte stage : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x8A;
 	// byte xpos : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x8A;
 	byte screen : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x133;
+	byte room : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x91;
 }
 
 startup
