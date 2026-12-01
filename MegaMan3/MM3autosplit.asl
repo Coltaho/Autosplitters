@@ -1,4 +1,6 @@
 //Made by Coltaho 2/19/2019
+//
+//update 12dec 2026
 
 state("fceux", "v2.2.3")
 {
@@ -39,7 +41,7 @@ state("nestopia")
 	// byte enemyidbreakman : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x53A;
 	byte myhp : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x10A;
 	byte soundfx : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x76A;
-	byte stage : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x88;
+	byte stage : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x8A;
 	// byte xpos : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x8A;
 	byte screen : "nestopia.exe", 0x1b2bcc, 0, 8, 0xc, 0xc, 0x133;
 }
@@ -51,7 +53,7 @@ startup
 	
 	settings.Add("infosection", true, "---Info---");
 	settings.Add("info", true, "Mega Man 3 Autosplitter v1.3 by Coltaho", "infosection");
-	settings.Add("info0", true, "- Supported emulators : FCEUX, Netstopia (maybe)", "infosection");
+	settings.Add("info0", true, "- Supported emulators : FCEUX, Nestopia", "infosection");
 	settings.Add("info1", true, "- Website : https://github.com/Coltaho/Autosplitters", "infosection");
 }
 
@@ -107,7 +109,7 @@ update {
 		vars.waiting = true;
 	}
 	
-	if (!vars.waiting && current.enemyid == 60 && current.stage == 2 && current.myhp > 128 && ((current.enemyhp == 0 && current.secondenemyhp == 14) || (current.enemyhp == 14 && current.secondenemyhp == 0))) {
+	if (!vars.waiting && current.room == 0x1E && current.stage == 2 && current.myhp > 128 && ((current.enemyhp == 0 && current.secondenemyhp == 14) || (current.enemyhp == 14 && current.secondenemyhp == 0))) {
 		print("--Stupid Gemini... Waiting for sound cue--");
 		vars.waiting = true;
 	}
