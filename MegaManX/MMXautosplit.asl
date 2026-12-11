@@ -109,6 +109,10 @@ startup
 			vars.memoryOffset = (IntPtr)0x8AB144;
 			vars.othermemoryOffset = (IntPtr)0x8CB437 - 0xF7;
 			break;
+        case 52477952: //bsnes (v115)
+            vars.memoryOffset = (IntPtr)0xB16D7C;
+            vars.othermemoryOffset = (IntPtr)0xB37067 - 0xF7;
+            break;
 		default:
 			vars.memoryOffset = IntPtr.Zero;
 			vars.othermemoryOffset = IntPtr.Zero;
